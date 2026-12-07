@@ -461,6 +461,79 @@
         "margin-bottom-mobile": 20
       }
     },
+    "testimonial_video_reels_wQF9Jg": {
+      "type": "testimonial-video-reels",
+      "blocks": {
+        "video_TYAVhE": {
+          "type": "video",
+          "settings": {
+            "video_hosted": "shopify://files/videos/shimmer-v-1.mp4",
+            "rating": "5",
+            "testimonial": "<p>\"They are true to fit, and are as glittery in real life like in the video.\"</p>",
+            "author": ""
+          }
+        },
+        "video_TNrhHP": {
+          "type": "video",
+          "settings": {
+            "video_hosted": "shopify://files/videos/shimmer-v-2.mp4",
+            "rating": "5",
+            "testimonial": "<p>\"Beautiful hose! Very shimmery & just the right sheerness.\"</p>",
+            "author": ""
+          }
+        },
+        "video_RhewFR": {
+          "type": "video",
+          "settings": {
+            "video_hosted": "shopify://files/videos/shimmer-v-3.mp4",
+            "rating": "5",
+            "testimonial": "<p>\"Love these tights. HIGHLY recommed.\"</p>",
+            "author": ""
+          }
+        },
+        "video_QxQFU4": {
+          "type": "video",
+          "settings": {
+            "video_hosted": "shopify://files/videos/shimmer-v-4.mp4",
+            "rating": "5",
+            "testimonial": "<p>\"Amazing sparkly tights that I can’t live without. I’ve worn them to so many events and receive so many compliments.\"</p>",
+            "author": ""
+          }
+        },
+        "video_zEQNLY": {
+          "type": "video",
+          "settings": {
+            "video_hosted": "shopify://files/videos/shimmer-v-5.mp4",
+            "rating": "5",
+            "testimonial": "<p>\"So comfy for tights. Fun and the fit is excellent.\"</p>",
+            "author": ""
+          }
+        }
+      },
+      "block_order": [
+        "video_TYAVhE",
+        "video_TNrhHP",
+        "video_RhewFR",
+        "video_QxQFU4",
+        "video_zEQNLY"
+      ],
+      "name": "t:sections.testimonial-video-reels.name",
+      "settings": {
+        "advanced_heading": false,
+        "heading": "See How They Style It",
+        "heading_richtext": "<h2>Testimonial video reels</h2>",
+        "video_button": false,
+        "text_alignment": "center",
+        "text_style": "body",
+        "color-body-text": "",
+        "background_color": "",
+        "margin-top": 20,
+        "margin-bottom": 20,
+        "show_mobile_spacing": false,
+        "margin-top-mobile": 20,
+        "margin-bottom-mobile": 20
+      }
+    },
     "lookbook_87Ytzk": {
       "type": "lookbook",
       "blocks": {
@@ -549,79 +622,6 @@
         "margin-bottom-mobile": 20
       }
     },
-    "testimonial_video_reels_wQF9Jg": {
-      "type": "testimonial-video-reels",
-      "blocks": {
-        "video_TYAVhE": {
-          "type": "video",
-          "settings": {
-            "video_hosted": "shopify://files/videos/shimmer-v-1.mp4",
-            "rating": "5",
-            "testimonial": "<p>\"They are true to fit, and are as glittery in real life like in the video.\"</p>",
-            "author": ""
-          }
-        },
-        "video_TNrhHP": {
-          "type": "video",
-          "settings": {
-            "video_hosted": "shopify://files/videos/shimmer-v-2.mp4",
-            "rating": "5",
-            "testimonial": "<p>\"Beautiful hose! Very shimmery & just the right sheerness.\"</p>",
-            "author": ""
-          }
-        },
-        "video_RhewFR": {
-          "type": "video",
-          "settings": {
-            "video_hosted": "shopify://files/videos/shimmer-v-3.mp4",
-            "rating": "5",
-            "testimonial": "<p>\"Love these tights. HIGHLY recommed.\"</p>",
-            "author": ""
-          }
-        },
-        "video_QxQFU4": {
-          "type": "video",
-          "settings": {
-            "video_hosted": "shopify://files/videos/shimmer-v-4.mp4",
-            "rating": "5",
-            "testimonial": "<p>\"Amazing sparkly tights that I can’t live without. I’ve worn them to so many events and receive so many compliments.\"</p>",
-            "author": ""
-          }
-        },
-        "video_zEQNLY": {
-          "type": "video",
-          "settings": {
-            "video_hosted": "shopify://files/videos/shimmer-v-5.mp4",
-            "rating": "5",
-            "testimonial": "<p>\"So comfy for tights. Fun and the fit is excellent.\"</p>",
-            "author": ""
-          }
-        }
-      },
-      "block_order": [
-        "video_TYAVhE",
-        "video_TNrhHP",
-        "video_RhewFR",
-        "video_QxQFU4",
-        "video_zEQNLY"
-      ],
-      "name": "t:sections.testimonial-video-reels.name",
-      "settings": {
-        "advanced_heading": false,
-        "heading": "See How They Style It",
-        "heading_richtext": "<h2>Testimonial video reels</h2>",
-        "video_button": false,
-        "text_alignment": "center",
-        "text_style": "body",
-        "color-body-text": "",
-        "background_color": "",
-        "margin-top": 20,
-        "margin-bottom": 20,
-        "show_mobile_spacing": false,
-        "margin-top-mobile": 20,
-        "margin-bottom-mobile": 20
-      }
-    },
     "xt_product_pickup_YNMiYy": {
       "type": "xt-product-pickup",
       "blocks": {
@@ -691,9 +691,9 @@
     "product_accordion_tabs_VWMA9q",
     "features_banner_VrBrnw",
     "lookbook_LzwBHx",
+    "testimonial_video_reels_wQF9Jg",
     "lookbook_87Ytzk",
     "lookbook_ATbWhH",
-    "testimonial_video_reels_wQF9Jg",
     "xt_product_pickup_YNMiYy",
     "17908233894bb6a267"
   ]
