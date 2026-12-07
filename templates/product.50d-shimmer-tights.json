@@ -390,310 +390,236 @@
         "margin-bottom-mobile": 10
       }
     },
-    "grid_view_LXJM3g": {
-      "type": "grid-view",
+    "lookbook_8ryV6k": {
+      "type": "lookbook",
       "blocks": {
-        "image_MzzbNp": {
+        "image_m6xjW3": {
           "type": "image",
           "settings": {
-            "subheading": "",
-            "subheading_disable_on_mobile": false,
-            "subheading_advanced_settings": false,
-            "subheading_text_style": "subtitle",
-            "text_uppercase": false,
-            "letter_spacing": 1,
-            "size_text_desktop": 100,
-            "size_text_mobile": 100,
-            "heading": "",
-            "heading_disable_on_mobile": false,
-            "size_heading": 100,
-            "size_heading_mobile": 100,
-            "text": "",
-            "text_disable_on_mobile": false,
+            "desktop_image": "shopify://shop_images/shimmer-goldsilver-5.png",
             "button_select": "primary",
-            "button_label": "",
-            "button_disable_on_mobile": false,
-            "button_link": "",
-            "button_link_in_new_window": false,
-            "color-body-text": "",
-            "color-overlay": "",
-            "color-overlay-opacity": 0,
-            "desktop_text_vertical_position": "center",
-            "desktop_text_horizontal_position": "center",
-            "mobile_image": "shopify://shop_images/photo_2.webp",
-            "mobile_text_vertical_position": "top",
-            "mobile_text_horizontal_position": "left"
+            "link": ""
           }
         },
-        "image_YMitB4": {
+        "image_xnxYiB": {
           "type": "image",
           "settings": {
-            "subheading": "",
-            "subheading_disable_on_mobile": false,
-            "subheading_advanced_settings": false,
-            "subheading_text_style": "subtitle",
-            "text_uppercase": false,
-            "letter_spacing": 1,
-            "size_text_desktop": 100,
-            "size_text_mobile": 100,
-            "heading": "",
-            "heading_disable_on_mobile": false,
-            "size_heading": 100,
-            "size_heading_mobile": 100,
-            "text": "",
-            "text_disable_on_mobile": false,
+            "desktop_image": "shopify://shop_images/shimmer-goldsilver-3.png",
             "button_select": "primary",
-            "button_label": "",
-            "button_disable_on_mobile": false,
-            "button_link": "",
-            "button_link_in_new_window": false,
-            "color-body-text": "",
-            "color-overlay": "",
-            "color-overlay-opacity": 0,
-            "desktop_text_vertical_position": "center",
-            "desktop_text_horizontal_position": "center",
-            "mobile_image": "shopify://shop_images/photo_3.webp",
-            "mobile_text_vertical_position": "top",
-            "mobile_text_horizontal_position": "left"
+            "link": ""
           }
         },
-        "image_ExH7aa": {
+        "image_thzgdh": {
           "type": "image",
           "settings": {
-            "subheading": "",
-            "subheading_disable_on_mobile": false,
-            "subheading_advanced_settings": false,
-            "subheading_text_style": "subtitle",
-            "text_uppercase": false,
-            "letter_spacing": 1,
-            "size_text_desktop": 100,
-            "size_text_mobile": 100,
-            "heading": "",
-            "heading_disable_on_mobile": false,
-            "size_heading": 100,
-            "size_heading_mobile": 100,
-            "text": "",
-            "text_disable_on_mobile": false,
+            "desktop_image": "shopify://shop_images/shimmer-goldblack-2.png",
             "button_select": "primary",
-            "button_label": "",
-            "button_disable_on_mobile": false,
-            "button_link": "",
-            "button_link_in_new_window": false,
-            "color-body-text": "",
-            "color-overlay": "",
-            "color-overlay-opacity": 0,
-            "desktop_text_vertical_position": "center",
-            "desktop_text_horizontal_position": "center",
-            "mobile_image": "shopify://shop_images/photo_1.webp",
-            "mobile_text_vertical_position": "top",
-            "mobile_text_horizontal_position": "left"
+            "link": ""
+          }
+        },
+        "image_wpqNKA": {
+          "type": "image",
+          "settings": {
+            "desktop_image": "shopify://shop_images/screenshot-20261202-135633.png",
+            "button_select": "primary",
+            "link": ""
+          }
+        },
+        "image_RMWYYn": {
+          "type": "image",
+          "settings": {
+            "desktop_image": "shopify://shop_images/screenshot-20261202-135647.png",
+            "button_select": "primary",
+            "link": ""
           }
         }
       },
       "block_order": [
-        "image_MzzbNp",
-        "image_YMitB4",
-        "image_ExH7aa"
+        "image_m6xjW3",
+        "image_xnxYiB",
+        "image_thzgdh",
+        "image_wpqNKA",
+        "image_RMWYYn"
       ],
-      "name": "t:sections.grid-view.settings.presets.name",
+      "name": "t:sections.lookbook.presets.name",
       "settings": {
         "advanced_heading": false,
-        "title": "Photo-Ready Look",
-        "heading_richtext": "<h2>Grid view</h2>",
-        "swipe_on_mobile": true,
+        "heading": "Photo-Ready Look",
+        "heading_richtext": "<h2>Lookbook</h2>",
+        "show_icons": false,
+        "heading_disable_on_mobile": false,
         "full-width-enabled": false,
-        "image_ratio": "adapt",
-        "spacing_desktop": "24",
-        "spacing_mobile": "16",
+        "column_gap_desk": 16,
+        "column_gap": 8,
         "color-body-text": "",
-        "background_color": "",
+        "color-overlay": "",
+        "color-overlay-opacity": 100,
         "margin-top": 20,
         "margin-bottom": 20,
-        "show_mobile_spacing": true,
-        "margin-top-mobile": 10,
-        "margin-bottom-mobile": 10
+        "show_mobile_spacing": false,
+        "margin-top-mobile": 20,
+        "margin-bottom-mobile": 20
       }
     },
-    "grid_view_ifkAgV": {
-      "type": "grid-view",
+    "testimonial_video_reels_jwXFXa": {
+      "type": "testimonial-video-reels",
       "blocks": {
-        "image_pycjbx": {
-          "type": "image",
+        "video_UAgWGH": {
+          "type": "video",
           "settings": {
-            "subheading": "",
-            "subheading_disable_on_mobile": false,
-            "subheading_advanced_settings": false,
-            "subheading_text_style": "subtitle",
-            "text_uppercase": false,
-            "letter_spacing": 1,
-            "size_text_desktop": 100,
-            "size_text_mobile": 100,
-            "heading": "",
-            "heading_disable_on_mobile": false,
-            "size_heading": 100,
-            "size_heading_mobile": 100,
-            "text": "",
-            "text_disable_on_mobile": false,
-            "button_select": "primary",
-            "button_label": "",
-            "button_disable_on_mobile": false,
-            "button_link": "",
-            "button_link_in_new_window": false,
-            "color-body-text": "",
-            "color-overlay": "",
-            "color-overlay-opacity": 0,
-            "desktop_text_vertical_position": "center",
-            "desktop_text_horizontal_position": "center",
-            "mobile_image": "shopify://shop_images/party_1.webp",
-            "mobile_text_vertical_position": "top",
-            "mobile_text_horizontal_position": "left"
+            "video_hosted": "shopify://files/videos/shimmer-v-1.mp4",
+            "rating": "5",
+            "testimonial": "<p>\"They are true to fit, and are as glittery in real life like in the video.\"</p>",
+            "author": ""
           }
         },
-        "image_3XzcNR": {
-          "type": "image",
+        "video_3JewMX": {
+          "type": "video",
           "settings": {
-            "subheading": "",
-            "subheading_disable_on_mobile": false,
-            "subheading_advanced_settings": false,
-            "subheading_text_style": "subtitle",
-            "text_uppercase": false,
-            "letter_spacing": 1,
-            "size_text_desktop": 100,
-            "size_text_mobile": 100,
-            "heading": "",
-            "heading_disable_on_mobile": false,
-            "size_heading": 100,
-            "size_heading_mobile": 100,
-            "text": "",
-            "text_disable_on_mobile": false,
-            "button_select": "primary",
-            "button_label": "",
-            "button_disable_on_mobile": false,
-            "button_link": "",
-            "button_link_in_new_window": false,
-            "color-body-text": "",
-            "color-overlay": "",
-            "color-overlay-opacity": 0,
-            "desktop_text_vertical_position": "center",
-            "desktop_text_horizontal_position": "center",
-            "mobile_image": "shopify://shop_images/party_2.webp",
-            "mobile_text_vertical_position": "top",
-            "mobile_text_horizontal_position": "left"
+            "video_hosted": "shopify://files/videos/shimmer-v-2.mp4",
+            "rating": "5",
+            "testimonial": "<p>\"Beautiful hose! Very shimmery & just the right sheerness.\"</p>",
+            "author": ""
+          }
+        },
+        "video_AWTEtt": {
+          "type": "video",
+          "settings": {
+            "video_hosted": "shopify://files/videos/shimmer-v-3.mp4",
+            "rating": "5",
+            "testimonial": "<p>\"Love these tights. HIGHLY recommed.\"</p>",
+            "author": ""
+          }
+        },
+        "video_JHezJc": {
+          "type": "video",
+          "settings": {
+            "video_hosted": "shopify://files/videos/shimmer-v-4.mp4",
+            "rating": "5",
+            "testimonial": "<p>\"Amazing sparkly tights that I can’t live without. I’ve worn them to so many events and receive so many compliments.\"</p>",
+            "author": ""
+          }
+        },
+        "video_tbca9q": {
+          "type": "video",
+          "settings": {
+            "video_hosted": "shopify://files/videos/shimmer-v-5.mp4",
+            "rating": "5",
+            "testimonial": "<p>\"So comfy for tights. Fun and the fit is excellent.\"</p>",
+            "author": ""
           }
         }
       },
       "block_order": [
-        "image_pycjbx",
-        "image_3XzcNR"
+        "video_UAgWGH",
+        "video_3JewMX",
+        "video_AWTEtt",
+        "video_JHezJc",
+        "video_tbca9q"
       ],
-      "name": "t:sections.grid-view.settings.presets.name",
+      "name": "t:sections.testimonial-video-reels.name",
       "settings": {
         "advanced_heading": false,
-        "title": "Party Essential",
-        "heading_richtext": "<h2>Grid view</h2>",
-        "swipe_on_mobile": true,
-        "full-width-enabled": false,
-        "image_ratio": "adapt",
-        "spacing_desktop": "24",
-        "spacing_mobile": "16",
+        "heading": "See How They Style It",
+        "heading_richtext": "<h2>Testimonial video reels</h2>",
+        "video_button": false,
+        "text_alignment": "center",
+        "text_style": "body",
         "color-body-text": "",
         "background_color": "",
         "margin-top": 20,
         "margin-bottom": 20,
-        "show_mobile_spacing": true,
-        "margin-top-mobile": 10,
-        "margin-bottom-mobile": 10
+        "show_mobile_spacing": false,
+        "margin-top-mobile": 20,
+        "margin-bottom-mobile": 20
       }
     },
-    "grid_view_wCynBd": {
-      "type": "grid-view",
+    "lookbook_PczmCz": {
+      "type": "lookbook",
       "blocks": {
-        "image_L9YTKi": {
+        "image_w477gH": {
           "type": "image",
           "settings": {
-            "subheading": "",
-            "subheading_disable_on_mobile": false,
-            "subheading_advanced_settings": false,
-            "subheading_text_style": "subtitle",
-            "text_uppercase": false,
-            "letter_spacing": 1,
-            "size_text_desktop": 100,
-            "size_text_mobile": 100,
-            "heading": "",
-            "heading_disable_on_mobile": false,
-            "size_heading": 100,
-            "size_heading_mobile": 100,
-            "text": "",
-            "text_disable_on_mobile": false,
+            "desktop_image": "shopify://shop_images/party_1.webp",
             "button_select": "primary",
-            "button_label": "",
-            "button_disable_on_mobile": false,
-            "button_link": "",
-            "button_link_in_new_window": false,
-            "color-body-text": "",
-            "color-overlay": "",
-            "color-overlay-opacity": 0,
-            "desktop_text_vertical_position": "center",
-            "desktop_text_horizontal_position": "center",
-            "mobile_image": "shopify://shop_images/shine_2_89c80bab-4957-40ce-a0db-ac2b71a1c306.webp",
-            "mobile_text_vertical_position": "top",
-            "mobile_text_horizontal_position": "left"
+            "link": ""
           }
         },
-        "image_qAgmk7": {
+        "image_NPdKHV": {
           "type": "image",
           "settings": {
-            "subheading": "",
-            "subheading_disable_on_mobile": false,
-            "subheading_advanced_settings": false,
-            "subheading_text_style": "subtitle",
-            "text_uppercase": false,
-            "letter_spacing": 1,
-            "size_text_desktop": 100,
-            "size_text_mobile": 100,
-            "heading": "",
-            "heading_disable_on_mobile": false,
-            "size_heading": 100,
-            "size_heading_mobile": 100,
-            "text": "",
-            "text_disable_on_mobile": false,
+            "desktop_image": "shopify://shop_images/party_2.webp",
             "button_select": "primary",
-            "button_label": "",
-            "button_disable_on_mobile": false,
-            "button_link": "",
-            "button_link_in_new_window": false,
-            "color-body-text": "",
-            "color-overlay": "",
-            "color-overlay-opacity": 0,
-            "desktop_text_vertical_position": "center",
-            "desktop_text_horizontal_position": "center",
-            "mobile_image": "shopify://shop_images/shine_1_289962ba-37a7-4f71-afcf-5cf5167b80b8.webp",
-            "mobile_text_vertical_position": "top",
-            "mobile_text_horizontal_position": "left"
+            "link": ""
           }
         }
       },
       "block_order": [
-        "image_L9YTKi",
-        "image_qAgmk7"
+        "image_w477gH",
+        "image_NPdKHV"
       ],
-      "name": "t:sections.grid-view.settings.presets.name",
+      "name": "t:sections.lookbook.presets.name",
       "settings": {
         "advanced_heading": false,
-        "title": "Star-Like Shine",
-        "heading_richtext": "<h2>Grid view</h2>",
-        "swipe_on_mobile": true,
+        "heading": "Party Essential",
+        "heading_richtext": "<h2>Lookbook</h2>",
+        "show_icons": false,
+        "heading_disable_on_mobile": false,
         "full-width-enabled": false,
-        "image_ratio": "adapt",
-        "spacing_desktop": "24",
-        "spacing_mobile": "16",
+        "column_gap_desk": 16,
+        "column_gap": 8,
         "color-body-text": "",
-        "background_color": "",
+        "color-overlay": "",
+        "color-overlay-opacity": 100,
         "margin-top": 20,
         "margin-bottom": 20,
-        "show_mobile_spacing": true,
-        "margin-top-mobile": 10,
-        "margin-bottom-mobile": 10
+        "show_mobile_spacing": false,
+        "margin-top-mobile": 20,
+        "margin-bottom-mobile": 20
+      }
+    },
+    "lookbook_wGxpdA": {
+      "type": "lookbook",
+      "blocks": {
+        "image_3jbwBT": {
+          "type": "image",
+          "settings": {
+            "desktop_image": "shopify://shop_images/shine_2_89c80bab-4957-40ce-a0db-ac2b71a1c306.webp",
+            "button_select": "primary",
+            "link": ""
+          }
+        },
+        "image_YB9jAz": {
+          "type": "image",
+          "settings": {
+            "desktop_image": "shopify://shop_images/shine_1_289962ba-37a7-4f71-afcf-5cf5167b80b8.webp",
+            "button_select": "primary",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "image_3jbwBT",
+        "image_YB9jAz"
+      ],
+      "name": "t:sections.lookbook.presets.name",
+      "settings": {
+        "advanced_heading": false,
+        "heading": "Star-Like Shine",
+        "heading_richtext": "<h2>Lookbook</h2>",
+        "show_icons": false,
+        "heading_disable_on_mobile": false,
+        "full-width-enabled": false,
+        "column_gap_desk": 16,
+        "column_gap": 8,
+        "color-body-text": "",
+        "color-overlay": "",
+        "color-overlay-opacity": 100,
+        "margin-top": 20,
+        "margin-bottom": 20,
+        "show_mobile_spacing": false,
+        "margin-top-mobile": 20,
+        "margin-bottom-mobile": 20
       }
     },
     "xt_product_pickup_wRrigp": {
@@ -764,9 +690,10 @@
     "blocks_X9QmkE",
     "product_accordion_tabs_VWMA9q",
     "features_banner_rr8A4F",
-    "grid_view_LXJM3g",
-    "grid_view_ifkAgV",
-    "grid_view_wCynBd",
+    "lookbook_8ryV6k",
+    "testimonial_video_reels_jwXFXa",
+    "lookbook_PczmCz",
+    "lookbook_wGxpdA",
     "xt_product_pickup_wRrigp",
     "179309360539026ddc"
   ]
