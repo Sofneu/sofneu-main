@@ -85,7 +85,7 @@
           "type": "information_popup",
           "settings": {
             "size_icon": "price_tag",
-            "size_link": "Save $30 in Black Friday",
+            "size_link": "Save $30 in Christmas Sale",
             "size_content": "bundle-savings",
             "metafield": "",
             "enable-striped-rows": true
