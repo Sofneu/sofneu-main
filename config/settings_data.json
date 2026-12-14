@@ -177,6 +177,11 @@
         "type": "shopify://apps/omega-facebook-pixel/blocks/app-embed-block/ecdcc423-3dbd-480c-85e8-fdb9789cf058",
         "disabled": false,
         "settings": {}
+      },
+      "8176665580738358564": {
+        "type": "shopify://apps/nile-ai-commerce/blocks/nile-click/019d46c7-7c2d-78f0-b4eb-3851ba32c786",
+        "disabled": false,
+        "settings": {}
       }
     },
     "colors": {
