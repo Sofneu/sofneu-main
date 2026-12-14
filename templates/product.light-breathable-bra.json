@@ -100,30 +100,10 @@
           "type": "information_popup",
           "settings": {
             "size_icon": "price_tag",
-            "size_link": "Save $30 in Black Friday",
+            "size_link": "Save $30 in Christmas Sale",
             "size_content": "bundle-savings",
             "metafield": "",
             "enable-striped-rows": true
-          }
-        },
-        "information_popup_pw9mqt": {
-          "type": "information_popup",
-          "disabled": true,
-          "settings": {
-            "size_icon": "ruler",
-            "size_link": "Size Chart",
-            "size_content": "eross-story",
-            "metafield": "",
-            "enable-striped-rows": true
-          }
-        },
-        "separator_xgqTJM": {
-          "type": "separator",
-          "settings": {
-            "show-separator-line": false,
-            "color-background": "#000000",
-            "margin-top": 8,
-            "margin-bottom": 4
           }
         },
         "buy_buttons": {
@@ -148,8 +128,6 @@
         "product_variations_7LBAAU",
         "variant_picker_7mHC3V",
         "information_popup_cFQqGw",
-        "information_popup_pw9mqt",
-        "separator_xgqTJM",
         "buy_buttons"
       ],
       "settings": {
