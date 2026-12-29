@@ -831,6 +831,89 @@
         "padding_bottom_desktop": 20
       }
     },
+    "testimonial_video_reels_TdBpjr": {
+      "type": "testimonial-video-reels",
+      "blocks": {
+        "video_GpQDUm": {
+          "type": "video",
+          "settings": {
+            "video_hosted": "shopify://files/videos/fleece-v-1.mp4",
+            "rating": "5",
+            "testimonial": "<p>“They look like nylons but are so comfortable and warm.”</p>",
+            "author": "Melinda B."
+          }
+        },
+        "video_kL6THC": {
+          "type": "video",
+          "settings": {
+            "video_hosted": "shopify://files/videos/fleece-v-2.mp4",
+            "rating": "5",
+            "testimonial": "<p>“They’re soft, warm, and cozy without feeling bulky.”</p>",
+            "author": "Latoy"
+          }
+        },
+        "video_8PX84m": {
+          "type": "video",
+          "settings": {
+            "video_hosted": "shopify://files/videos/fleece-v-3.mp4",
+            "rating": "5",
+            "testimonial": "<p>“the one shade deeper still Looked great and natural!”</p>",
+            "author": "Monique"
+          }
+        },
+        "video_7xyQzz": {
+          "type": "video",
+          "settings": {
+            "video_hosted": "shopify://files/videos/fleece-v-6.mp4",
+            "rating": "5",
+            "testimonial": "<p>“I’m very tall and slim, and the M fits great. Very well made”</p>",
+            "author": "Amelia H."
+          }
+        },
+        "video_dHraW3": {
+          "type": "video",
+          "settings": {
+            "video_hosted": "shopify://files/videos/fleece-v-5.mp4",
+            "rating": "5",
+            "testimonial": "<p>“Wide waist band is comfortable and does not slip down or dig in.”</p>",
+            "author": "Kindle Doe"
+          }
+        },
+        "video_CBPk7w": {
+          "type": "video",
+          "settings": {
+            "video_hosted": "shopify://files/videos/fleece-v-6.mp4",
+            "rating": "5",
+            "testimonial": "<p>“They’re comfortable, stretchy, and fit nicely without feeling too tight.”</p>",
+            "author": "Lisa D."
+          }
+        }
+      },
+      "block_order": [
+        "video_GpQDUm",
+        "video_kL6THC",
+        "video_8PX84m",
+        "video_7xyQzz",
+        "video_dHraW3",
+        "video_CBPk7w"
+      ],
+      "name": "t:sections.testimonial-video-reels.name",
+      "settings": {
+        "advanced_heading": false,
+        "heading": "See Them in Real Life",
+        "heading_richtext": "<h2>Testimonial video reels</h2>",
+        "video_button": false,
+        "text_alignment": "center",
+        "text_style": "body",
+        "color-body-text": "",
+        "background_color": "",
+        "margin-top": 20,
+        "margin-bottom": 20,
+        "show_mobile_spacing": false,
+        "margin-top-mobile": 20,
+        "margin-bottom-mobile": 20
+      }
+    },
     "xt_product_pickup_EEk6pw": {
       "type": "xt-product-pickup",
       "blocks": {
@@ -906,6 +989,7 @@
     "rich_text_XpJW9J",
     "text_overlay_qcmFHm",
     "pair_comparison_htBBdW",
+    "testimonial_video_reels_TdBpjr",
     "xt_product_pickup_EEk6pw",
     "1790782163bac88a98"
   ]
