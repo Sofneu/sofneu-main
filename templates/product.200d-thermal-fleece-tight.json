@@ -603,6 +603,7 @@
         "icon_item_jTzGta",
         "icon_item_pYTdgD"
       ],
+      "disabled": true,
       "name": "Text Overlay",
       "settings": {
         "mobile_image": "shopify://shop_images/200d_fleece_4d77efcc-ac7f-44ac-a230-24b2826903bd.png",
@@ -717,6 +718,7 @@
         "image_L9YTKi",
         "image_KYpUm7"
       ],
+      "disabled": true,
       "name": "t:sections.grid-view.settings.presets.name",
       "settings": {
         "advanced_heading": false,
@@ -826,6 +828,7 @@
         "icon_item_UUEX8w",
         "icon_item_cft4zi"
       ],
+      "disabled": true,
       "name": "Text Overlay",
       "settings": {
         "mobile_image": "shopify://shop_images/200d_details.png",
@@ -974,6 +977,100 @@
       "settings": {
         "include_margins": true
       }
+    },
+    "image_comparison_WEFLbM": {
+      "type": "image-comparison",
+      "blocks": {
+        "feature_FdKV8C": {
+          "type": "feature",
+          "settings": {
+            "label": "Feature 1",
+            "column_1_type": "check",
+            "column_1_text": "",
+            "column_2_type": "cross",
+            "column_2_text": "",
+            "column_3_type": "cross",
+            "column_3_text": "",
+            "column_4_type": "cross",
+            "column_4_text": ""
+          }
+        },
+        "feature_RVH4MT": {
+          "type": "feature",
+          "settings": {
+            "label": "Feature 2",
+            "column_1_type": "check",
+            "column_1_text": "",
+            "column_2_type": "cross",
+            "column_2_text": "",
+            "column_3_type": "cross",
+            "column_3_text": "",
+            "column_4_type": "cross",
+            "column_4_text": ""
+          }
+        },
+        "feature_JeqreT": {
+          "type": "feature",
+          "settings": {
+            "label": "Feature 3",
+            "column_1_type": "check",
+            "column_1_text": "",
+            "column_2_type": "cross",
+            "column_2_text": "",
+            "column_3_type": "cross",
+            "column_3_text": "",
+            "column_4_type": "cross",
+            "column_4_text": ""
+          }
+        }
+      },
+      "block_order": [
+        "feature_FdKV8C",
+        "feature_RVH4MT",
+        "feature_JeqreT"
+      ],
+      "name": "图片与对比表",
+      "settings": {
+        "kicker": "",
+        "heading": "The Sofneu difference",
+        "description": "<p><strong>Better fabric. Better fit. Better feel.</strong></p>",
+        "title_position": "table",
+        "feature_heading": "Details",
+        "show_image": true,
+        "image": "shopify://shop_images/fleece-chic.png",
+        "image_caption": "",
+        "image_ratio": "4/5",
+        "mobile_image_ratio": "4/5",
+        "image_fit": "cover",
+        "image_radius": 12,
+        "desktop_layout": "image-left",
+        "mobile_layout": "image-top",
+        "vertical_alignment": "center",
+        "image_width": 40,
+        "max_width": 1300,
+        "gap": 48,
+        "mobile_gap": 24,
+        "columns": 2,
+        "column_1_name": "Sofneu",
+        "column_1_detail": "Premium Fleece Line",
+        "column_2_name": "Others",
+        "column_2_detail": "AMZ & TK",
+        "column_3_name": "Option 3",
+        "column_3_detail": "",
+        "column_4_name": "Option 4",
+        "column_4_detail": "",
+        "highlight_column": "1",
+        "icon_style": "soft",
+        "background": "",
+        "accent": "",
+        "padding_top": 56,
+        "padding_bottom": 56,
+        "mobile_padding_top": 32,
+        "mobile_padding_bottom": 32,
+        "row_spacing": 16,
+        "mobile_row_spacing": 12,
+        "note": ""
+      }
     }
   },
   "order": [
@@ -991,6 +1088,7 @@
     "text_overlay_qcmFHm",
     "pair_comparison_htBBdW",
     "xt_product_pickup_DeBith",
-    "17930950095f58c535"
+    "17930950095f58c535",
+    "image_comparison_WEFLbM"
   ]
 }
