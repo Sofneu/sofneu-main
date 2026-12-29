@@ -165,7 +165,7 @@
             "show_item_2": true,
             "title_2": "Durability",
             "value_2": 90,
-            "label_2": "Super Durable",
+            "label_2": "Ultra Durable",
             "show_item_3": true,
             "title_3": "Stretch",
             "value_3": 60,
@@ -388,6 +388,89 @@
         "show_mobile_spacing": true,
         "margin-top-mobile": 10,
         "margin-bottom-mobile": 10
+      }
+    },
+    "testimonial_video_reels_XbjRgF": {
+      "type": "testimonial-video-reels",
+      "blocks": {
+        "video_xq36iA": {
+          "type": "video",
+          "settings": {
+            "video_hosted": "shopify://files/videos/fleece-v-4.mp4",
+            "rating": "5",
+            "testimonial": "<p>“They’re comfortable, stretchy, and fit nicely without feeling too tight.”</p>",
+            "author": "Celia D."
+          }
+        },
+        "video_rgnjpt": {
+          "type": "video",
+          "settings": {
+            "video_hosted": "shopify://files/videos/fleece-v-1.mp4",
+            "rating": "5",
+            "testimonial": "<p>“They look like nylons but are so comfortable and warm.”</p>",
+            "author": "Melinda B. Doe"
+          }
+        },
+        "video_pH4kVg": {
+          "type": "video",
+          "settings": {
+            "video_hosted": "shopify://files/videos/fleece-v-2.mp4",
+            "rating": "5",
+            "testimonial": "<p>“They’re soft, warm, and cozy without feeling bulky.”</p>",
+            "author": "Latoy"
+          }
+        },
+        "video_QH4XNQ": {
+          "type": "video",
+          "settings": {
+            "video_hosted": "shopify://files/videos/fleece-v-3.mp4",
+            "rating": "5",
+            "testimonial": "<p>“the one shade deeper still Looked great and natural!”</p>",
+            "author": "Monique"
+          }
+        },
+        "video_L8MLkQ": {
+          "type": "video",
+          "settings": {
+            "video_hosted": "shopify://files/videos/fleece-v-6.mp4",
+            "rating": "5",
+            "testimonial": "<p>“I’m very tall and slim, and the M fits great. Very well made”</p>",
+            "author": "Amelia H."
+          }
+        },
+        "video_KDxHMH": {
+          "type": "video",
+          "settings": {
+            "video_hosted": "shopify://files/videos/fleece-v-5.mp4",
+            "rating": "5",
+            "testimonial": "<p>“Wide waist band is comfortable and does not slip down or dig in.”</p>",
+            "author": "Kindle Doe"
+          }
+        }
+      },
+      "block_order": [
+        "video_xq36iA",
+        "video_rgnjpt",
+        "video_pH4kVg",
+        "video_QH4XNQ",
+        "video_L8MLkQ",
+        "video_KDxHMH"
+      ],
+      "name": "t:sections.testimonial-video-reels.name",
+      "settings": {
+        "advanced_heading": false,
+        "heading": "See Them in Real Life",
+        "heading_richtext": "<h2>Testimonial video reels</h2>",
+        "video_button": false,
+        "text_alignment": "center",
+        "text_style": "body",
+        "color-body-text": "",
+        "background_color": "",
+        "margin-top": 20,
+        "margin-bottom": 20,
+        "show_mobile_spacing": false,
+        "margin-top-mobile": 20,
+        "margin-bottom-mobile": 20
       }
     },
     "background_video_QUHbQz": {
@@ -899,6 +982,7 @@
     "blocks_X9QmkE",
     "product_accordion_tabs_VWMA9q",
     "features_banner_QEfy66",
+    "testimonial_video_reels_XbjRgF",
     "background_video_QUHbQz",
     "pair_comparison_G6kwLG",
     "text_overlay_9AbVzy",
