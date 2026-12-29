@@ -1,0 +1,11 @@
+{% case type %}
+  {% when 'check' %}
+    <span class="sfc-section__mark sfc-section__mark--check"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false"><path d="m5 12 4.5 4.5L19 7"/></svg><span class="sfc-section__sr">{{ yes_label | escape }}</span></span>
+  {% when 'cross' %}
+    <span class="sfc-section__mark sfc-section__mark--cross"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false"><path d="m7 7 10 10M17 7 7 17"/></svg><span class="sfc-section__sr">{{ no_label | escape }}</span></span>
+  {% when 'dash' %}
+    <span aria-hidden="true">—</span><span class="sfc-section__sr">{{ na_label | escape }}</span>
+  {% else %}
+    {{ text | escape | newline_to_br }}
+{% endcase %}
+{% if type == 'check' or type == 'cross' %}{% if text != blank %}<span class="sfc-section__cell-label">{{ text | escape }}</span>{% endif %}{% endif %}

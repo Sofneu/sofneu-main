@@ -1,0 +1,736 @@
+{%- liquid
+  assign comparison_columns = section.settings.columns | default: 2
+  assign comparison_accent = section.settings.accent | default: settings['color-button-primary-background']
+  assign comparison_background = section.settings.background | default: settings['color-background']
+  assign comparison_ink = settings['color-body-text']
+  assign comparison_highlight = section.settings.highlight_column | default: '1' | plus: 0
+  if comparison_highlight > comparison_columns
+    assign comparison_highlight = 1
+  endif
+  assign has_image = false
+  if section.settings.show_image
+    if section.settings.image != blank or section.settings.mobile_image != blank or request.design_mode
+      assign has_image = true
+    endif
+  endif
+  assign comparison_label = section.settings.heading | default: 'Product comparison'
+-%}
+{{ 'section-image-comparison.css' | asset_url | stylesheet_tag }}
+{% style %}
+  #ImageComparison-{{ section.id }} {
+    --sfc-width: {{ section.settings.max_width }}px;
+    --sfc-image-width: {{ section.settings.image_width }}%;
+    --sfc-image-ratio: {{ section.settings.image_ratio }};
+    --sfc-mobile-image-ratio: {{ section.settings.mobile_image_ratio }};
+    --sfc-image-fit: {{ section.settings.image_fit }};
+    --sfc-radius: {{ section.settings.image_radius }}px;
+    --sfc-gap: {{ section.settings.gap }}px;
+    --sfc-mobile-gap: {{ section.settings.mobile_gap }}px;
+    --sfc-top: {{ section.settings.padding_top }}px;
+    --sfc-bottom: {{ section.settings.padding_bottom }}px;
+    --sfc-mobile-top: {{ section.settings.mobile_padding_top }}px;
+    --sfc-mobile-bottom: {{ section.settings.mobile_padding_bottom }}px;
+    --sfc-row-space: {{ section.settings.row_spacing }}px;
+    --sfc-mobile-row-space: {{ section.settings.mobile_row_spacing }}px;
+    --sfc-column-count: {{ comparison_columns }};
+    --sfc-accent: {{ comparison_accent }};
+    --sfc-bg: {{ comparison_background }};
+    --sfc-soft-bg: {{ comparison_accent | color_modify: 'alpha', 0.12 }};
+    --sfc-neutral-bg: {{ comparison_ink | color_modify: 'alpha', 0.08 }};
+    --sfc-group-bg: {{ comparison_ink | color_modify: 'alpha', 0.04 }};
+  }
+{% endstyle %}
+<div id="ImageComparison-{{ section.id }}" class="sfc-section sfc-section--{{ section.settings.desktop_layout }} sfc-section--mobile-{{ section.settings.mobile_layout }} sfc-section--{{ section.settings.vertical_alignment }} sfc-section--{{ section.settings.icon_style }}{% unless has_image %} sfc-section--no-image{% endunless %}" data-columns="{{ comparison_columns }}" data-highlight="{{ comparison_highlight }}">
+  <div class="sfc-section__inner">
+    {% if section.settings.title_position == 'above' %}
+      {% render 'image-comparison-heading', section: section %}
+    {% endif %}
+    <div class="sfc-section__layout">
+      {% if has_image %}
+        <figure class="sfc-section__media">
+          {%- assign primary_image = section.settings.image | default: section.settings.mobile_image -%}
+          {% if primary_image != blank %}
+            <picture>
+              {% if section.settings.mobile_image != blank %}
+                <source media="(max-width: 749px)" srcset="{{ section.settings.mobile_image | image_url: width: 480 }} 480w, {{ section.settings.mobile_image | image_url: width: 900 }} 900w" sizes="100vw">
+              {% endif %}
+              <img src="{{ primary_image | image_url: width: 1400 }}" srcset="{{ primary_image | image_url: width: 480 }} 480w, {{ primary_image | image_url: width: 900 }} 900w, {{ primary_image | image_url: width: 1400 }} 1400w" sizes="{% if section.settings.desktop_layout == 'image-top' %}100vw{% else %}(min-width: 750px) {{ section.settings.image_width }}vw, 100vw{% endif %}" alt="{{ primary_image.alt | escape }}" width="{{ primary_image.width }}" height="{{ primary_image.height }}" loading="lazy" style="--sfc-focal-point: {{ primary_image.presentation.focal_point | default: 'center' }}; --sfc-mobile-focal-point: {{ section.settings.mobile_image.presentation.focal_point | default: primary_image.presentation.focal_point | default: 'center' }}">
+            </picture>
+          {% else %}
+            {{ 'image' | placeholder_svg_tag: 'sfc-section__placeholder' }}
+          {% endif %}
+          {% if section.settings.image_caption != blank %}<figcaption>{{ section.settings.image_caption | escape }}</figcaption>{% endif %}
+        </figure>
+      {% endif %}
+      <div class="sfc-section__content">
+        {% if section.settings.title_position == 'table' %}
+          {% render 'image-comparison-heading', section: section %}
+        {% endif %}
+        <div class="sfc-section__scroll"{% if comparison_columns > 2 %} role="region" aria-label="{{ comparison_label | escape }}" tabindex="0"{% endif %}>
+          <table class="sfc-section__table">
+            <caption class="sfc-section__sr">{{ comparison_label | escape }}</caption>
+            <colgroup><col class="sfc-section__feature-col">{% for column in (1..comparison_columns) %}<col>{% endfor %}</colgroup>
+            <thead><tr>
+              <th scope="col">{{ section.settings.feature_heading | escape }}</th>
+              {% for column in (1..comparison_columns) %}
+                {% assign name_key = 'column_' | append: column | append: '_name' %}
+                {% assign detail_key = 'column_' | append: column | append: '_detail' %}
+                <th scope="col">{{ section.settings[name_key] | escape }}{% if section.settings[detail_key] != blank %}<span class="sfc-section__column-detail">{{ section.settings[detail_key] | escape }}</span>{% endif %}</th>
+              {% endfor %}
+            </tr></thead>
+            <tbody>
+              {% for block in section.blocks %}
+                {% if block.type == 'group' %}
+                  <tr class="sfc-section__group" {{ block.shopify_attributes }}><th colspan="{{ comparison_columns | plus: 1 }}" scope="rowgroup">{{ block.settings.label | escape }}</th></tr>
+                {% else %}
+                  <tr {{ block.shopify_attributes }}>
+                    <th scope="row">{{ block.settings.label | escape }}</th>
+                    {% for column in (1..comparison_columns) %}
+                      {% assign type_key = 'column_' | append: column | append: '_type' %}
+                      {% assign text_key = 'column_' | append: column | append: '_text' %}
+                      <td>
+                        {% render 'image-comparison-cell', type: block.settings[type_key], text: block.settings[text_key], yes_label: 'Yes', no_label: 'No', na_label: 'Not specified' %}
+                      </td>
+                    {% endfor %}
+                  </tr>
+                {% endif %}
+              {% endfor %}
+            </tbody>
+          </table>
+        </div>
+        {% if section.settings.note != blank %}<div class="sfc-section__note rte">{{ section.settings.note }}</div>{% endif %}
+      </div>
+    </div>
+  </div>
+</div>
+
+{% schema %}
+{
+  "name": "图片与对比表",
+  "tag": "section",
+  "max_blocks": 30,
+  "settings": [
+    {
+      "type": "header",
+      "content": "内容与标题"
+    },
+    {
+      "type": "text",
+      "id": "kicker",
+      "label": "小标题"
+    },
+    {
+      "type": "textarea",
+      "id": "heading",
+      "label": "主标题",
+      "default": "The Sofneu difference"
+    },
+    {
+      "type": "richtext",
+      "id": "description",
+      "label": "标题说明"
+    },
+    {
+      "type": "select",
+      "id": "title_position",
+      "label": "标题位置",
+      "options": [
+        {
+          "value": "table",
+          "label": "表格上方"
+        },
+        {
+          "value": "above",
+          "label": "整个分区上方"
+        }
+      ],
+      "default": "table"
+    },
+    {
+      "type": "text",
+      "id": "feature_heading",
+      "label": "特点栏标题",
+      "default": "Details"
+    },
+    {
+      "type": "header",
+      "content": "图片"
+    },
+    {
+      "type": "checkbox",
+      "id": "show_image",
+      "label": "显示图片",
+      "default": true
+    },
+    {
+      "type": "image_picker",
+      "id": "image",
+      "label": "PC 图片",
+      "info": "推荐：4:5 / 1600×2000；面料细节可选 1:1 / 1600×1600。裁切焦点沿用图片焦点。"
+    },
+    {
+      "type": "image_picker",
+      "id": "mobile_image",
+      "label": "手机图片（可选）",
+      "info": "推荐 4:3 / 1600×1200。不上传则沿用 PC 图片。"
+    },
+    {
+      "type": "text",
+      "id": "image_caption",
+      "label": "图片下方说明"
+    },
+    {
+      "type": "select",
+      "id": "image_ratio",
+      "label": "PC 图片比例",
+      "options": [
+        {
+          "value": "4/5",
+          "label": "4:5 竖图"
+        },
+        {
+          "value": "1/1",
+          "label": "1:1 方图"
+        },
+        {
+          "value": "4/3",
+          "label": "4:3 横图"
+        },
+        {
+          "value": "16/9",
+          "label": "16:9 横图"
+        },
+        {
+          "value": "auto",
+          "label": "原图比例"
+        }
+      ],
+      "default": "4/5"
+    },
+    {
+      "type": "select",
+      "id": "mobile_image_ratio",
+      "label": "手机图片比例",
+      "options": [
+        {
+          "value": "4/5",
+          "label": "4:5 竖图"
+        },
+        {
+          "value": "1/1",
+          "label": "1:1 方图"
+        },
+        {
+          "value": "4/3",
+          "label": "4:3 横图"
+        },
+        {
+          "value": "16/9",
+          "label": "16:9 横图"
+        },
+        {
+          "value": "auto",
+          "label": "原图比例"
+        }
+      ],
+      "default": "4/3"
+    },
+    {
+      "type": "select",
+      "id": "image_fit",
+      "label": "图片显示方式",
+      "options": [
+        {
+          "value": "cover",
+          "label": "裁切填满"
+        },
+        {
+          "value": "contain",
+          "label": "完整显示"
+        }
+      ],
+      "default": "cover"
+    },
+    {
+      "type": "range",
+      "id": "image_radius",
+      "label": "图片圆角",
+      "min": 0,
+      "max": 32,
+      "step": 2,
+      "default": 12,
+      "unit": "px"
+    },
+    {
+      "type": "header",
+      "content": "布局"
+    },
+    {
+      "type": "select",
+      "id": "desktop_layout",
+      "label": "PC 布局",
+      "options": [
+        {
+          "value": "image-left",
+          "label": "左图右表"
+        },
+        {
+          "value": "image-right",
+          "label": "左表右图"
+        },
+        {
+          "value": "image-top",
+          "label": "上图下表"
+        }
+      ],
+      "default": "image-left"
+    },
+    {
+      "type": "select",
+      "id": "mobile_layout",
+      "label": "手机布局",
+      "options": [
+        {
+          "value": "image-top",
+          "label": "上图下表"
+        },
+        {
+          "value": "image-bottom",
+          "label": "上表下图"
+        }
+      ],
+      "default": "image-top"
+    },
+    {
+      "type": "select",
+      "id": "vertical_alignment",
+      "label": "PC 垂直对齐",
+      "options": [
+        {
+          "value": "center",
+          "label": "居中"
+        },
+        {
+          "value": "top",
+          "label": "顶部"
+        }
+      ],
+      "default": "center"
+    },
+    {
+      "type": "range",
+      "id": "image_width",
+      "label": "PC 图片宽度",
+      "min": 30,
+      "max": 50,
+      "step": 5,
+      "default": 40,
+      "unit": "%"
+    },
+    {
+      "type": "range",
+      "id": "max_width",
+      "label": "分区最大宽度",
+      "min": 900,
+      "max": 1600,
+      "step": 50,
+      "default": 1300,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "gap",
+      "label": "PC 图表间距",
+      "min": 16,
+      "max": 80,
+      "step": 4,
+      "default": 48,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "mobile_gap",
+      "label": "手机图表间距",
+      "min": 12,
+      "max": 48,
+      "step": 4,
+      "default": 24,
+      "unit": "px"
+    },
+    {
+      "type": "header",
+      "content": "对比对象"
+    },
+    {
+      "type": "range",
+      "id": "columns",
+      "label": "对比对象数量",
+      "min": 2,
+      "max": 4,
+      "step": 1,
+      "default": 2,
+      "info": "两家默认不横滑；三家及以上在空间不足时仅表格横滑。隐藏的列会保留已填内容。"
+    },
+    {
+      "type": "text",
+      "id": "column_1_name",
+      "label": "对象 1 名称",
+      "default": "Sofneu"
+    },
+    {
+      "type": "text",
+      "id": "column_1_detail",
+      "label": "对象 1 补充说明"
+    },
+    {
+      "type": "text",
+      "id": "column_2_name",
+      "label": "对象 2 名称",
+      "default": "Others"
+    },
+    {
+      "type": "text",
+      "id": "column_2_detail",
+      "label": "对象 2 补充说明"
+    },
+    {
+      "type": "text",
+      "id": "column_3_name",
+      "label": "对象 3 名称",
+      "default": "Option 3",
+      "visible_if": "{{ section.settings.columns >= 3 }}"
+    },
+    {
+      "type": "text",
+      "id": "column_3_detail",
+      "label": "对象 3 补充说明",
+      "visible_if": "{{ section.settings.columns >= 3 }}"
+    },
+    {
+      "type": "text",
+      "id": "column_4_name",
+      "label": "对象 4 名称",
+      "default": "Option 4",
+      "visible_if": "{{ section.settings.columns >= 4 }}"
+    },
+    {
+      "type": "text",
+      "id": "column_4_detail",
+      "label": "对象 4 补充说明",
+      "visible_if": "{{ section.settings.columns >= 4 }}"
+    },
+    {
+      "type": "select",
+      "id": "highlight_column",
+      "label": "强调对象",
+      "options": [
+        {
+          "value": "0",
+          "label": "不强调"
+        },
+        {
+          "value": "1",
+          "label": "对象 1"
+        },
+        {
+          "value": "2",
+          "label": "对象 2"
+        },
+        {
+          "value": "3",
+          "label": "对象 3"
+        },
+        {
+          "value": "4",
+          "label": "对象 4"
+        }
+      ],
+      "default": "1",
+      "info": "强调对象不在当前列数内时，暂用对象 1；增加列数后恢复原选择。"
+    },
+    {
+      "type": "select",
+      "id": "icon_style",
+      "label": "勾叉样式",
+      "options": [
+        {
+          "value": "soft",
+          "label": "强调对象的勾带浅底"
+        },
+        {
+          "value": "plain",
+          "label": "纯图标"
+        },
+        {
+          "value": "both",
+          "label": "所有勾叉均带浅底"
+        }
+      ],
+      "default": "soft"
+    },
+    {
+      "type": "header",
+      "content": "主题与间距"
+    },
+    {
+      "type": "paragraph",
+      "content": "字体、字号、文字色、边框色和背景默认沿用主题。下方颜色留空时继承主题，强调色沿用主按钮颜色。"
+    },
+    {
+      "type": "color",
+      "id": "background",
+      "label": "自定义背景（可留空）"
+    },
+    {
+      "type": "color",
+      "id": "accent",
+      "label": "自定义强调色（可留空）"
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "label": "PC 上间距",
+      "min": 0,
+      "max": 120,
+      "step": 4,
+      "default": 56,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "label": "PC 下间距",
+      "min": 0,
+      "max": 120,
+      "step": 4,
+      "default": 56,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "mobile_padding_top",
+      "label": "手机上间距",
+      "min": 0,
+      "max": 80,
+      "step": 4,
+      "default": 32,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "mobile_padding_bottom",
+      "label": "手机下间距",
+      "min": 0,
+      "max": 80,
+      "step": 4,
+      "default": 32,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "row_spacing",
+      "label": "PC 行上下间距",
+      "min": 8,
+      "max": 32,
+      "step": 2,
+      "default": 16,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "mobile_row_spacing",
+      "label": "手机行上下间距",
+      "min": 8,
+      "max": 24,
+      "step": 2,
+      "default": 12,
+      "unit": "px"
+    },
+    {
+      "type": "header",
+      "content": "说明与无障碍标签"
+    },
+    {
+      "type": "richtext",
+      "id": "note",
+      "label": "表格下方备注"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "feature",
+      "name": "对比行",
+      "settings": [
+        {
+          "type": "text",
+          "id": "label",
+          "label": "特点名称",
+          "default": "Feature"
+        },
+        {
+          "type": "select",
+          "id": "column_1_type",
+          "label": "对象 1 显示方式",
+          "options": [
+            {
+              "value": "text",
+              "label": "文字／数字／符号"
+            },
+            {
+              "value": "check",
+              "label": "勾 ✓"
+            },
+            {
+              "value": "cross",
+              "label": "叉 ×"
+            },
+            {
+              "value": "dash",
+              "label": "横线 —"
+            }
+          ],
+          "default": "check"
+        },
+        {
+          "type": "text",
+          "id": "column_1_text",
+          "label": "对象 1 内容／图标补充文字",
+          "info": "建议短句。文字、数字、单位或符号均可填写。"
+        },
+        {
+          "type": "select",
+          "id": "column_2_type",
+          "label": "对象 2 显示方式",
+          "options": [
+            {
+              "value": "text",
+              "label": "文字／数字／符号"
+            },
+            {
+              "value": "check",
+              "label": "勾 ✓"
+            },
+            {
+              "value": "cross",
+              "label": "叉 ×"
+            },
+            {
+              "value": "dash",
+              "label": "横线 —"
+            }
+          ],
+          "default": "cross"
+        },
+        {
+          "type": "text",
+          "id": "column_2_text",
+          "label": "对象 2 内容／图标补充文字",
+          "info": "建议短句。文字、数字、单位或符号均可填写。"
+        },
+        {
+          "type": "select",
+          "id": "column_3_type",
+          "label": "对象 3 显示方式",
+          "options": [
+            {
+              "value": "text",
+              "label": "文字／数字／符号"
+            },
+            {
+              "value": "check",
+              "label": "勾 ✓"
+            },
+            {
+              "value": "cross",
+              "label": "叉 ×"
+            },
+            {
+              "value": "dash",
+              "label": "横线 —"
+            }
+          ],
+          "default": "cross",
+          "visible_if": "{{ section.settings.columns >= 3 }}"
+        },
+        {
+          "type": "text",
+          "id": "column_3_text",
+          "label": "对象 3 内容／图标补充文字",
+          "info": "建议短句。文字、数字、单位或符号均可填写。",
+          "visible_if": "{{ section.settings.columns >= 3 }}"
+        },
+        {
+          "type": "select",
+          "id": "column_4_type",
+          "label": "对象 4 显示方式",
+          "options": [
+            {
+              "value": "text",
+              "label": "文字／数字／符号"
+            },
+            {
+              "value": "check",
+              "label": "勾 ✓"
+            },
+            {
+              "value": "cross",
+              "label": "叉 ×"
+            },
+            {
+              "value": "dash",
+              "label": "横线 —"
+            }
+          ],
+          "default": "cross",
+          "visible_if": "{{ section.settings.columns >= 4 }}"
+        },
+        {
+          "type": "text",
+          "id": "column_4_text",
+          "label": "对象 4 内容／图标补充文字",
+          "info": "建议短句。文字、数字、单位或符号均可填写。",
+          "visible_if": "{{ section.settings.columns >= 4 }}"
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "name": "分组标题",
+      "settings": [
+        {
+          "type": "text",
+          "id": "label",
+          "label": "分组名称",
+          "default": "Details"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "图片与对比表",
+      "blocks": [
+        {
+          "type": "feature",
+          "settings": {
+            "label": "Feature 1"
+          }
+        },
+        {
+          "type": "feature",
+          "settings": {
+            "label": "Feature 2"
+          }
+        },
+        {
+          "type": "feature",
+          "settings": {
+            "label": "Feature 3"
+          }
+        }
+      ]
+    }
+  ],
+  "class": "section-image-comparison"
+}
+{% endschema %}
