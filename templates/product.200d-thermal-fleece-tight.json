@@ -917,6 +917,145 @@
         "padding_bottom_desktop": 20
       }
     },
+    "image_comparison_GgJNGV": {
+      "type": "image-comparison",
+      "blocks": {
+        "feature_FnaXFk": {
+          "type": "feature",
+          "settings": {
+            "label": "Premium Nylon Fabric",
+            "column_1_type": "check",
+            "column_1_text": "",
+            "column_2_type": "cross",
+            "column_2_text": "",
+            "column_3_type": "cross",
+            "column_3_text": "",
+            "column_4_type": "cross",
+            "column_4_text": ""
+          }
+        },
+        "feature_yMn4pB": {
+          "type": "feature",
+          "settings": {
+            "label": "Abrasion-Resistant",
+            "column_1_type": "check",
+            "column_1_text": "",
+            "column_2_type": "cross",
+            "column_2_text": "",
+            "column_3_type": "cross",
+            "column_3_text": "",
+            "column_4_type": "cross",
+            "column_4_text": ""
+          }
+        },
+        "feature_TRGRBG": {
+          "type": "feature",
+          "settings": {
+            "label": "No Ankle Line",
+            "column_1_type": "check",
+            "column_1_text": "",
+            "column_2_type": "cross",
+            "column_2_text": "",
+            "column_3_type": "cross",
+            "column_3_text": "",
+            "column_4_type": "cross",
+            "column_4_text": ""
+          }
+        },
+        "feature_AEhY7M": {
+          "type": "feature",
+          "settings": {
+            "label": "Ultra-Soft Fleece",
+            "column_1_type": "check",
+            "column_1_text": "",
+            "column_2_type": "cross",
+            "column_2_text": "",
+            "column_3_type": "cross",
+            "column_3_text": "",
+            "column_4_type": "cross",
+            "column_4_text": ""
+          }
+        },
+        "feature_VcwADz": {
+          "type": "feature",
+          "settings": {
+            "label": "Without Bulk",
+            "column_1_type": "check",
+            "column_1_text": "",
+            "column_2_type": "cross",
+            "column_2_text": "",
+            "column_3_type": "cross",
+            "column_3_text": "",
+            "column_4_type": "cross",
+            "column_4_text": ""
+          }
+        },
+        "feature_jjAwJw": {
+          "type": "feature",
+          "settings": {
+            "label": "Easy Stretch",
+            "column_1_type": "check",
+            "column_1_text": "",
+            "column_2_type": "cross",
+            "column_2_text": "",
+            "column_3_type": "cross",
+            "column_3_text": "",
+            "column_4_type": "cross",
+            "column_4_text": ""
+          }
+        }
+      },
+      "block_order": [
+        "feature_FnaXFk",
+        "feature_yMn4pB",
+        "feature_TRGRBG",
+        "feature_AEhY7M",
+        "feature_VcwADz",
+        "feature_jjAwJw"
+      ],
+      "name": "图片与对比表",
+      "settings": {
+        "kicker": "",
+        "heading": "The Sofneu difference",
+        "description": "<p><strong>Better fabric. Better fit. Better feel.</strong></p>",
+        "title_position": "table",
+        "feature_heading": "Details",
+        "show_image": true,
+        "image": "shopify://shop_images/fleece-chic.png",
+        "image_caption": "",
+        "image_ratio": "4/5",
+        "mobile_image_ratio": "4/5",
+        "image_fit": "cover",
+        "image_radius": 12,
+        "desktop_layout": "image-left",
+        "mobile_layout": "image-top",
+        "vertical_alignment": "center",
+        "image_width": 40,
+        "max_width": 1300,
+        "gap": 48,
+        "mobile_gap": 24,
+        "columns": 2,
+        "column_1_name": "Sofneu",
+        "column_1_detail": "Premium Fleece Line",
+        "column_2_name": "Others",
+        "column_2_detail": "AMZ & TK",
+        "column_3_name": "Option 3",
+        "column_3_detail": "",
+        "column_4_name": "Option 4",
+        "column_4_detail": "",
+        "highlight_column": "1",
+        "icon_style": "soft",
+        "background": "",
+        "accent": "",
+        "padding_top": 56,
+        "padding_bottom": 56,
+        "mobile_padding_top": 32,
+        "mobile_padding_bottom": 32,
+        "row_spacing": 16,
+        "mobile_row_spacing": 12,
+        "note": ""
+      }
+    },
     "xt_product_pickup_EEk6pw": {
       "type": "xt-product-pickup",
       "blocks": {
@@ -993,6 +1132,7 @@
     "rich_text_XpJW9J",
     "text_overlay_qcmFHm",
     "pair_comparison_htBBdW",
+    "image_comparison_GgJNGV",
     "xt_product_pickup_EEk6pw",
     "1790782163bac88a98"
   ]
