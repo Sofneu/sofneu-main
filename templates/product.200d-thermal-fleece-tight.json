@@ -984,7 +984,7 @@
         "feature_FdKV8C": {
           "type": "feature",
           "settings": {
-            "label": "Feature 1",
+            "label": "Premium Nylon Fabric",
             "column_1_type": "check",
             "column_1_text": "",
             "column_2_type": "cross",
@@ -998,7 +998,7 @@
         "feature_RVH4MT": {
           "type": "feature",
           "settings": {
-            "label": "Feature 2",
+            "label": "Abrasion-Resistant",
             "column_1_type": "check",
             "column_1_text": "",
             "column_2_type": "cross",
@@ -1012,7 +1012,49 @@
         "feature_JeqreT": {
           "type": "feature",
           "settings": {
-            "label": "Feature 3",
+            "label": "No Ankle Line",
+            "column_1_type": "check",
+            "column_1_text": "",
+            "column_2_type": "cross",
+            "column_2_text": "",
+            "column_3_type": "cross",
+            "column_3_text": "",
+            "column_4_type": "cross",
+            "column_4_text": ""
+          }
+        },
+        "feature_DqfbRX": {
+          "type": "feature",
+          "settings": {
+            "label": "Ultra-Soft Fleece",
+            "column_1_type": "check",
+            "column_1_text": "",
+            "column_2_type": "cross",
+            "column_2_text": "",
+            "column_3_type": "cross",
+            "column_3_text": "",
+            "column_4_type": "cross",
+            "column_4_text": ""
+          }
+        },
+        "feature_BQ6xAc": {
+          "type": "feature",
+          "settings": {
+            "label": "Without Bulk",
+            "column_1_type": "check",
+            "column_1_text": "",
+            "column_2_type": "cross",
+            "column_2_text": "",
+            "column_3_type": "cross",
+            "column_3_text": "",
+            "column_4_type": "cross",
+            "column_4_text": ""
+          }
+        },
+        "feature_zEeAqD": {
+          "type": "feature",
+          "settings": {
+            "label": "Easy Stretch",
             "column_1_type": "check",
             "column_1_text": "",
             "column_2_type": "cross",
@@ -1027,7 +1069,10 @@
       "block_order": [
         "feature_FdKV8C",
         "feature_RVH4MT",
-        "feature_JeqreT"
+        "feature_JeqreT",
+        "feature_DqfbRX",
+        "feature_BQ6xAc",
+        "feature_zEeAqD"
       ],
       "name": "图片与对比表",
       "settings": {
@@ -1087,8 +1132,8 @@
     "rich_text_XpJW9J",
     "text_overlay_qcmFHm",
     "pair_comparison_htBBdW",
+    "image_comparison_WEFLbM",
     "xt_product_pickup_DeBith",
-    "17930950095f58c535",
-    "image_comparison_WEFLbM"
+    "17930950095f58c535"
   ]
 }
