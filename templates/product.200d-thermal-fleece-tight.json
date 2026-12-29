@@ -405,7 +405,7 @@
         "video_rgnjpt": {
           "type": "video",
           "settings": {
-            "video_hosted": "shopify://files/videos/fleece-v-1.mp4",
+            "video_hosted": "shopify://files/videos/fleece-v-11.mp4",
             "rating": "5",
             "testimonial": "<p>“They look like nylons but are so comfortable and warm.”</p>",
             "author": "Melinda B. Doe"
@@ -917,67 +917,6 @@
         "padding_bottom_desktop": 20
       }
     },
-    "xt_product_pickup_DeBith": {
-      "type": "xt-product-pickup",
-      "blocks": {
-        "product_DJi7ym": {
-          "type": "product",
-          "settings": {
-            "product": "80d-velvet-control-top-opaque-tights"
-          }
-        },
-        "product_nyTm4d": {
-          "type": "product",
-          "settings": {
-            "product": "tencel-modal-long-sleeve-pajama-set"
-          }
-        },
-        "product_Ntnzp6": {
-          "type": "product",
-          "settings": {
-            "product": "cleavage-silicone-sticky-bra"
-          }
-        },
-        "product_xq4rxk": {
-          "type": "product",
-          "settings": {
-            "product": "push-up-bra-inserts"
-          }
-        }
-      },
-      "block_order": [
-        "product_DJi7ym",
-        "product_nyTm4d",
-        "product_Ntnzp6",
-        "product_xq4rxk"
-      ],
-      "name": "XT 商品选购区",
-      "settings": {
-        "title": "You May Also Like",
-        "subtitle": "",
-        "image_ratio": "portrait",
-        "show_product_rating": false,
-        "enable_quick_add_button": true,
-        "quick_add_mode": "below_product"
-      }
-    },
-    "17930950095f58c535": {
-      "type": "apps",
-      "blocks": {
-        "cwilltrustoo_reviews_review_widget_pP4Jp8": {
-          "type": "shopify://apps/cwilltrustoo-reviews/blocks/review-widget/c8f15077-6475-4e86-ad06-b66038d5ba2c",
-          "settings": {
-            "product": "200d-fleece-lined-thermal-tights"
-          }
-        }
-      },
-      "block_order": [
-        "cwilltrustoo_reviews_review_widget_pP4Jp8"
-      ],
-      "settings": {
-        "include_margins": true
-      }
-    },
     "image_comparison_WEFLbM": {
       "type": "image-comparison",
       "blocks": {
@@ -1115,6 +1054,67 @@
         "row_spacing": 16,
         "mobile_row_spacing": 12,
         "note": ""
+      }
+    },
+    "xt_product_pickup_DeBith": {
+      "type": "xt-product-pickup",
+      "blocks": {
+        "product_DJi7ym": {
+          "type": "product",
+          "settings": {
+            "product": "80d-velvet-control-top-opaque-tights"
+          }
+        },
+        "product_nyTm4d": {
+          "type": "product",
+          "settings": {
+            "product": "tencel-modal-long-sleeve-pajama-set"
+          }
+        },
+        "product_Ntnzp6": {
+          "type": "product",
+          "settings": {
+            "product": "cleavage-silicone-sticky-bra"
+          }
+        },
+        "product_xq4rxk": {
+          "type": "product",
+          "settings": {
+            "product": "push-up-bra-inserts"
+          }
+        }
+      },
+      "block_order": [
+        "product_DJi7ym",
+        "product_nyTm4d",
+        "product_Ntnzp6",
+        "product_xq4rxk"
+      ],
+      "name": "XT 商品选购区",
+      "settings": {
+        "title": "You May Also Like",
+        "subtitle": "",
+        "image_ratio": "portrait",
+        "show_product_rating": false,
+        "enable_quick_add_button": true,
+        "quick_add_mode": "below_product"
+      }
+    },
+    "17930950095f58c535": {
+      "type": "apps",
+      "blocks": {
+        "cwilltrustoo_reviews_review_widget_pP4Jp8": {
+          "type": "shopify://apps/cwilltrustoo-reviews/blocks/review-widget/c8f15077-6475-4e86-ad06-b66038d5ba2c",
+          "settings": {
+            "product": "200d-fleece-lined-thermal-tights"
+          }
+        }
+      },
+      "block_order": [
+        "cwilltrustoo_reviews_review_widget_pP4Jp8"
+      ],
+      "settings": {
+        "include_margins": true
       }
     }
   },
