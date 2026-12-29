@@ -1,0 +1,7 @@
+{% if section.settings.kicker != blank or section.settings.heading != blank or section.settings.description != blank %}
+  <header class="sfc-section__heading">
+    {% if section.settings.kicker != blank %}<p class="sfc-section__kicker">{{ section.settings.kicker | escape }}</p>{% endif %}
+    {% if section.settings.heading != blank %}<h2>{{ section.settings.heading | escape | newline_to_br }}</h2>{% endif %}
+    {% if section.settings.description != blank %}<div class="sfc-section__description rte">{{ section.settings.description }}</div>{% endif %}
+  </header>
+{% endif %}
