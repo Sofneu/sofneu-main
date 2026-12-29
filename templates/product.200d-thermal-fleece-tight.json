@@ -834,6 +834,15 @@
     "testimonial_video_reels_TdBpjr": {
       "type": "testimonial-video-reels",
       "blocks": {
+        "video_CBPk7w": {
+          "type": "video",
+          "settings": {
+            "video_hosted": "shopify://files/videos/fleece-v-4.mp4",
+            "rating": "5",
+            "testimonial": "<p>“They’re comfortable, stretchy, and fit nicely without feeling too tight.”</p>",
+            "author": "Lisa D."
+          }
+        },
         "video_GpQDUm": {
           "type": "video",
           "settings": {
@@ -878,24 +887,15 @@
             "testimonial": "<p>“Wide waist band is comfortable and does not slip down or dig in.”</p>",
             "author": "Kindle Doe"
           }
-        },
-        "video_CBPk7w": {
-          "type": "video",
-          "settings": {
-            "video_hosted": "shopify://files/videos/fleece-v-6.mp4",
-            "rating": "5",
-            "testimonial": "<p>“They’re comfortable, stretchy, and fit nicely without feeling too tight.”</p>",
-            "author": "Lisa D."
-          }
         }
       },
       "block_order": [
+        "video_CBPk7w",
         "video_GpQDUm",
         "video_kL6THC",
         "video_8PX84m",
         "video_7xyQzz",
-        "video_dHraW3",
-        "video_CBPk7w"
+        "video_dHraW3"
       ],
       "name": "t:sections.testimonial-video-reels.name",
       "settings": {
