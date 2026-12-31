@@ -11,6 +11,7 @@
   "sections": {
     "image_banner_XmnTHi": {
       "type": "image-banner",
+      "disabled": true,
       "name": "t:sections.image-banner.presets.name",
       "settings": {
         "advanced_heading": false,
@@ -46,7 +47,6 @@
     },
     "background_video_VPfVnM": {
       "type": "background-video",
-      "disabled": true,
       "name": "t:sections.background-video.presets.name",
       "settings": {
         "advanced_heading": false,
